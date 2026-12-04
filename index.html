@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="el">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Βαθμολογίες Ταινιών</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Βαθμολογίες Ταινιών</h1>
+        <nav>
+            <a href="index.html">Αρχική</a>
+            <a href="admin.html">Διαχείριση</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Ταινίες</h2>
+
+        <article>
+            <h3>Inception (2010)</h3>
+            <p>Ένας κλέφτης που μπαίνει στα όνειρα των άλλων αναλαμβάνει να φυτέψει μια ιδέα στο μυαλό ενός επιχειρηματία.</p>
+
+            <h4>Σχόλια</h4>
+            <ul>
+                <li><strong>Μαρία:</strong> Εξαιρετικό σενάριο και μουσική!</li>
+                <li><strong>Νίκος:</strong> Θέλει δεύτερη προβολή για να το καταλάβεις.</li>
+            </ul>
+
+            <form action="add-comment.php" method="post">
+                <input type="hidden" name="movie_id" value="1">
+                <p><label>Όνομα: <input type="text" name="author" required></label></p>
+                <p><label>Σχόλιο:<br>
+                    <textarea name="comment" rows="3" cols="40" required></textarea></label></p>
+                <p><input type="submit" value="Υποβολή σχολίου"></p>
+            </form>
+        </article>
+
+        <article>
+            <h3>The Matrix (1999)</h3>
+            <p>Ένας προγραμματιστής ανακαλύπτει ότι η πραγματικότητα όπως την ξέρει είναι μια προσομοίωση.</p>
+
+            <h4>Σχόλια</h4>
+            <ul>
+                <li><strong>Έλενα:</strong> Κλασικό sci-fi, δεν παλιώνει.</li>
+            </ul>
+
+            <form action="add-comment.php" method="post">
+                <input type="hidden" name="movie_id" value="2">
+                <p><label>Όνομα: <input type="text" name="author" required></label></p>
+                <p><label>Σχόλιο:<br>
+                    <textarea name="comment" rows="3" cols="40" required></textarea></label></p>
+                <p><input type="submit" value="Υποβολή σχολίου"></p>
+            </form>
+        </article>
+
+        <article>
+            <h3>Interstellar (2014)</h3>
+            <p>Μια ομάδα εξερευνητών ταξιδεύει μέσα από μια σκουληκότρυπα αναζητώντας νέο σπίτι για την ανθρωπότητα.</p>
+
+            <h4>Σχόλια</h4>
+            <p>Δεν υπάρχουν σχόλια ακόμα.</p>
+
+            <form action="add-comment.php" method="post">
+                <input type="hidden" name="movie_id" value="3">
+                <p><label>Όνομα: <input type="text" name="author" required></label></p>
+                <p><label>Σχόλιο:<br>
+                    <textarea name="comment" rows="3" cols="40" required></textarea></label></p>
+                <p><input type="submit" value="Υποβολή σχολίου"></p>
+            </form>
+        </article>
+    </main>
+
+    <footer>
+        <p>Εργαστήριο Διαδικτυακών Εφαρμογών</p>
+    </footer>
+</body>
+
+</html>
