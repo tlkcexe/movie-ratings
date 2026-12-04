@@ -244,3 +244,65 @@ footer {
         overflow-x: auto;
     }
 }
+
+/* ==========================================================
+   Στάδιο PHP: μηνύματα, κουμπιά και φόρμα σύνδεσης
+   ========================================================== */
+
+.flash {
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius);
+    border-left: 5px solid;
+    margin: 0 0 1.5rem;
+}
+
+.flash.success {
+    background: #e8f3ea;
+    border-color: #2f7d46;
+    color: #1d4d2b;
+}
+
+.flash.error {
+    background: #fbeaea;
+    border-color: var(--danger);
+    color: #6e1a1d;
+}
+
+.empty {
+    color: var(--muted);
+    font-style: italic;
+}
+
+input[type="password"] {
+    width: 100%;
+    max-width: 480px;
+    margin-top: 0.25rem;
+    padding: 0.55rem 0.7rem;
+    font: inherit;
+    border: 1px solid #c9bfb8;
+    border-radius: var(--radius);
+    background: #fff;
+}
+
+form.inline {
+    margin: 0;
+}
+
+.link-danger {
+    background: none;
+    border: none;
+    padding: 0;
+    font: inherit;
+    font-weight: 600;
+    color: var(--danger);
+    cursor: pointer;
+}
+
+.link-danger:hover {
+    text-decoration: underline;
+}
+
+.link-danger:focus-visible {
+    outline: 3px solid var(--brass);
+    outline-offset: 2px;
+}
